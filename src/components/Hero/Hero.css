@@ -1,0 +1,107 @@
+.hero {
+  position: relative;
+  height: 100%;
+  padding: 0 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: white;
+}
+
+.hero-text h2 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.hero-text p {
+  font-size: 20px;
+  font-weight: 300;
+}
+
+.hero-explore {
+  margin-top: 40px;
+  display: flex;
+  align-items: center;
+  background: white;
+  color: #222;
+  padding: 12px 24px;
+  border-radius: 40px;
+  cursor: pointer;
+  width: fit-content;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.hero-explore:hover {
+  background: orange;
+  color: white;
+}
+
+.hero-explore .arrow {
+  margin-left: 10px;
+}
+
+.hero-controls {
+  position: absolute;
+  bottom: 40px;
+  left: 10%;
+  right: 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero-dots {
+  display: flex;
+  gap: 15px;
+  list-style: none;
+}
+
+.hero-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.hero-dot.active {
+  background: orange;
+}
+
+.hero-play {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.hero-play svg {
+  color: white;
+  font-size: 20px;
+}
+
+.hero-play span {
+  font-size: 16px;
+  font-weight: 400;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-text h2 {
+    font-size: 32px;
+    line-height: 1.3;
+  }
+
+  .hero-text p {
+    font-size: 16px;
+  }
+
+  .hero-controls {
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start;
+  }
+}
